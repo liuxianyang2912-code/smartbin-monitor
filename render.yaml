@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: smartbin-monitor
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.mjs
+    envVars:
+      - key: DATA_MODE
+        value: demo
